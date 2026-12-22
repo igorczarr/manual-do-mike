@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "brand": "Manual do Mike",
+    "tagline": "Carreiras Policiais",
+    "archetype": "Precisão Tática / Briefing Operacional",
+    "ssotUrl": "https://manualdomike.com.br/",
+    "extractedAt": "2026-12-17",
+    "polarities": ["dark-tactical", "paper-tactical"],
+    "version": "1.0.0"
+  },
+  "color": {
+    "dark": {
+      "bg": "#0A0A08",
+      "bg2": "#0E0E0B",
+      "panel": "#141410",
+      "panel2": "#1A1914",
+      "line": "rgba(236, 231, 220, 0.1)",
+      "line2": "rgba(236, 231, 220, 0.16)",
+      "text": "#ECE7DC",
+      "soft": "#B9B3A6",
+      "muted": "#8A8477",
+      "dim": "#5E594F",
+      "gold": "#D4AF37",
+      "goldL": "#ECD27A",
+      "goldLL": "#F5E3A1",
+      "goldD": "#A8841F",
+      "goldDD": "#4A3A10",
+      "goldRgb": "212, 175, 55",
+      "red": "#E5765C",
+      "gradients": {
+        "goldMetallic": "linear-gradient(180deg, #F5E3A1 0%, #D4AF37 55%, #A8841F 100%)",
+        "hudLine": "linear-gradient(90deg, rgba(212, 175, 55, 0.45), rgba(212, 175, 55, 0))",
+        "bandBorder": "rgba(212, 175, 55, 0.08)"
+      }
+    },
+    "paper": {
+      "surface": "#FFFFFF",
+      "surfaceWarm": "#F8F6F1",
+      "panelTint": "#F2EFE6",
+      "panelAlt": "#EAE6DA",
+      "panelDark": "#0A0A08",
+      "ink": "#0A0A08",
+      "inkSoft": "#2E2C24",
+      "inkMuted": "#5E594F",
+      "goldAccent": "#D4AF37",
+      "goldInk": "#7A5E0F",
+      "goldBorder": "#A8841F",
+      "alertInk": "#B53D22",
+      "alertBg": "#FDF2EF",
+      "line": "rgba(10, 10, 8, 0.12)",
+      "lineStrong": "rgba(10, 10, 8, 0.24)"
+    },
+    "brandMark": {
+      "note": "Paleta protegida do brasão Pitbull (logo-96.png / logo.webp) e variante harmonizada (emblema-mike.webp). Nunca recolorir ou distorcer o arquivo original.",
+      "black": "#000000",
+      "yellowPrimary": "#F8C800",
+      "yellowHighlight": "#FFC800",
+      "emblemGoldHarmonized": "#D4AF37"
+    }
+  },
+  "typography": {
+    "families": {
+      "head": "'Chakra Petch', system-ui, sans-serif",
+      "mono": "'JetBrains Mono', ui-monospace, monospace",
+      "sans": "'Archivo', system-ui, sans-serif"
+    },
+    "docxFallbacks": {
+      "head": "Bahnschrift, Arial Narrow, sans-serif",
+      "mono": "Consolas, Courier New, monospace",
+      "sans": "Calibri, Segoe UI, Arial, sans-serif"
+    },
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap",
+    "weights": {
+      "head": [500, 600, 700],
+      "mono": [400, 500, 700],
+      "sans": [400, 500, 600, 700, 800]
+    },
+    "webScale": {
+      "h1": "clamp(40px, 5.8vw, 88px)",
+      "sectionTitle": "clamp(32px, 4.2vw, 58px)",
+      "lead": "clamp(16px, 1.35vw, 19px)",
+      "body": "16px",
+      "button": "15px",
+      "hud": "12px",
+      "tag": "11px",
+      "rail": "10px"
+    },
+    "printScaleA4": {
+      "coverTitle": "34pt",
+      "h1Discipline": "18pt",
+      "h2Topic": "12.5pt",
+      "body": "10pt",
+      "bodyLineHeight": 1.55,
+      "hudHeader": "8pt",
+      "calloutLabel": "8.5pt",
+      "tableCell": "9pt",
+      "footerMeta": "7.5pt"
+    },
+    "tracking": {
+      "title": "-0.01em",
+      "hero": "-0.015em",
+      "button": "0.08em",
+      "monoDefault": "0.12em",
+      "hud": "0.14em",
+      "tag": "0.16em",
+      "rail": "0.24em"
+    }
+  },
+  "geometry": {
+    "borderRadius": {
+      "default": "0px",
+      "statusDot": "50%",
+      "mediaOnlyMax": "8px",
+      "modalContainer": "12px"
+    },
+    "chamfers": {
+      "cut7": "polygon(0 0, 100% 0, 100% calc(100% - 7px), calc(100% - 7px) 100%, 0 100%)",
+      "cut9": "polygon(0 0, 100% 0, 100% calc(100% - 9px), calc(100% - 9px) 100%, 0 100%)",
+      "cut10": "polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%)",
+      "cut12": "polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%)",
+      "tagTopRight8": "polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%)",
+      "cutBottomLeft8": "polygon(0 0, 100% 0, 100% 100%, 30% 100%, 0 calc(100% - 8px))"
+    },
+    "brackets": {
+      "size": "12px",
+      "stroke": "1.5px solid #D4AF37",
+      "offset": "-7px",
+      "hoverExpand": "3px"
+    },
+    "grain": {
+      "opacity": 0.22,
+      "blendMode": "overlay",
+      "printDisabled": true
+    }
+  },
+  "layout": {
+    "web": {
+      "maxWidth": "1240px",
+      "navHeight": "64px",
+      "pad": "clamp(20px, 5vw, 64px)",
+      "sectionPadY": "clamp(80px, 10vw, 140px)"
+    },
+    "editorialA4": {
+      "pageSize": "210mm x 297mm",
+      "margins": {
+        "top": "20mm",
+        "right": "18mm",
+        "bottom": "20mm",
+        "left": "18mm"
+      }
+    }
+  },
+  "motion": {
+    "ease": "cubic-bezier(.2, .8, .2, 1)",
+    "keyframes": [
+      "sheen",
+      "blink",
+      "sweep",
+      "ping",
+      "bfPulso",
+      "mq",
+      "spin",
+      "selp",
+      "bnfill",
+      "casing",
+      "flash",
+      "hole",
+      "impact",
+      "trc"
+    ],
+    "reducedMotion": "mandatory"
+  },
+  "editorialComponents": {
+    "sourceDocument": "Apostila_Completa_Soldado_PMBA.docx",
+    "components": [
+      {
+        "id": "cover-dark-ops",
+        "sourceScope": "Parágrafos iniciais de capa (APOSTILA / SOLDADO PMBA / EDIÇÃO)",
+        "polarity": "dark-tactical",
+        "spec": "Fundo #0A0A08, emblema Pitbull em destaque, barra superior dourada, título Chakra Petch uppercase + chanfro 12px, metadados JetBrains Mono."
+      },
+      {
+        "id": "running-hud",
+        "sourceScope": "word/header1.xml & word/footer1.xml",
+        "polarity": "paper-tactical",
+        "spec": "Header/Footer em JetBrains Mono 7.5-8pt #5E594F uppercase com filete 0.5pt rgba(10,10,8,0.12) e numeração tática."
+      },
+      {
+        "id": "hud-toc",
+        "sourceScope": "Heading1 SUMÁRIO + 15 itens + seções finais",
+        "polarity": "paper-tactical",
+        "spec": "Lista indexada [ 01 ]..[ 15 ] em JetBrains Mono #7A5E0F + título em Archivo 600 #0A0A08 + líderes pontilhados."
+      },
+      {
+        "id": "discipline-h1",
+        "sourceScope": "19 Heading1 (ex.: 1. LÍNGUA PORTUGUESA .. GABARITO GERAL)",
+        "polarity": "dark-tactical",
+        "spec": "Banner full-width #0A0A08 com tag HUD [ 0N ] // DISCIPLINA em #D4AF37, título Chakra Petch 18pt #ECE7DC e filete inferior dourado 2pt."
+      },
+      {
+        "id": "topic-h2",
+        "sourceScope": "100 Heading2 (ex.: 1.1 Compreensão e interpretação)",
+        "polarity": "paper-tactical",
+        "spec": "Chakra Petch 12.5pt 600 #0A0A08 com marcador lateral 3pt #D4AF37 e numeração tabular #7A5E0F."
+      },
+      {
+        "id": "body-and-lists",
+        "sourceScope": "165 Normal, 265 ListBullet, 9 ListNumber",
+        "polarity": "paper-tactical",
+        "spec": "Archivo 10pt/1.55 #0A0A08 em #FFFFFF/#F8F6F1; bullets com marcador quadrado tático (■) em #A8841F; listas numeradas com dígito mono #7A5E0F."
+      },
+      {
+        "id": "callout-tactical",
+        "sourceScope": "3 tabelas de 1 linha (ATENÇÃO, REGRA, COMPROMISSO DO CANDIDATO)",
+        "polarity": "paper-tactical",
+        "spec": "Caixa #F2EFE6 (ou #FDF2EF para ATENÇÃO) com borda esquerda 3.5pt #D4AF37 (ou #B53D22), tag mono uppercase e canto inferior direito chanfrado."
+      },
+      {
+        "id": "data-tables",
+        "sourceScope": "2 tabelas estruturadas (Estrutura da prova 4x3, Plano de estudos 8x3)",
+        "polarity": "paper-tactical",
+        "spec": "Cabeçalho #0A0A08 com texto #D4AF37/#ECE7DC Chakra Petch 9pt uppercase; linhas alternadas #FFFFFF / #F8F6F1; bordas horizontais rgba(10,10,8,0.12)."
+      },
+      {
+        "id": "question-drill",
+        "sourceScope": "204 ListBullet2 (alternativas A-D) + 72 blocos Gabarito comentado",
+        "polarity": "paper-tactical",
+        "spec": "Enunciado em Archivo 10pt; alternativas A-D em bloco compacto; Gabarito em faixa #F2EFE6 com badge [ GABARITO: X ] em #0A0A08/#D4AF37 e justificativa em #2E2C24."
+      },
+      {
+        "id": "end-sections",
+        "sourceScope": "Redação (13), Estratégia (14), Mini-Simulado (15), Gabarito Geral, Legislação",
+        "polarity": "paper-tactical",
+        "spec": "Grade de gabarito em colunas mono tabulares e blocos de fontes oficiais com links sublinhados em #7A5E0F."
+      }
+    ]
+  }
+}

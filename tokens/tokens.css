@@ -1,0 +1,106 @@
+/* ==========================================================================
+   Manual do Mike — Design System Tokens (Dual-Polarity)
+   SSOT Web: https://manualdomike.com.br/
+   Polaridades: Dark Tactical (:root) | Paper Tactical ([data-theme="paper"] / @media print)
+   ========================================================================== */
+
+:root {
+  /* --- Superfícies (SSOT Dark Tactical) --- */
+  --bg: #0A0A08;
+  --bg-2: #0E0E0B;
+  --panel: #141410;
+  --panel-2: #1A1914;
+  --line: rgba(236, 231, 220, 0.1);
+  --line-2: rgba(236, 231, 220, 0.16);
+
+  /* --- Tintas & Hierarquia de Texto --- */
+  --text: #ECE7DC;
+  --soft: #B9B3A6;
+  --muted: #8A8477;
+  --dim: #5E594F; /* Uso restrito a telemetria decorativa / bordas (2.85:1 em #0A0A08) */
+
+  /* --- Ouro Tático & Alertas --- */
+  --gold: #D4AF37;
+  --gold-l: #ECD27A;
+  --gold-ll: #F5E3A1;
+  --gold-d: #A8841F;
+  --gold-dd: #4A3A10;
+  --gold-rgb: 212, 175, 55;
+  --red: #E5765C;
+
+  /* --- Tokens semânticos auxiliares (Paper & Editorial) --- */
+  --gold-ink: #D4AF37;
+  --alert-ink: #E5765C;
+  --alert-bg: rgba(229, 118, 92, 0.12);
+  --grad-gold: linear-gradient(180deg, var(--gold-ll) 0%, var(--gold) 55%, var(--gold-d) 100%);
+  --grad-hud: linear-gradient(90deg, rgba(var(--gold-rgb), 0.45), rgba(var(--gold-rgb), 0));
+
+  /* --- Tipografia --- */
+  --head: 'Chakra Petch', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+  --sans: 'Archivo', system-ui, sans-serif;
+
+  /* --- Layout & Movimento --- */
+  --nav-h: 64px;
+  --pad: clamp(20px, 5vw, 64px);
+  --max: 1240px;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+
+  /* --- Geometria Chanfrada (45°) --- */
+  --clip-chamfer-sm: polygon(0 0, 100% 0, 100% calc(100% - 7px), calc(100% - 7px) 100%, 0 100%);
+  --clip-chamfer-md: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%);
+  --clip-chamfer-lg: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%);
+  --clip-tag: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%);
+}
+
+/* ==========================================================================
+   Paper Tactical — Miolo Editorial & Impressão (WCAG AA / AAA)
+   ========================================================================== */
+[data-theme="paper"] {
+  --bg: #FFFFFF;
+  --bg-2: #F8F6F1;
+  --panel: #F2EFE6;
+  --panel-2: #EAE6DA;
+  --line: rgba(10, 10, 8, 0.12);
+  --line-2: rgba(10, 10, 8, 0.24);
+
+  --text: #0A0A08;
+  --soft: #2E2C24;
+  --muted: #5E594F;
+  --dim: #7A756A;
+
+  /* Ouro #D4AF37 fica exclusivo para filetes, barras laterais e badges com texto #0A0A08 */
+  --gold-ink: #7A5E0F;   /* >= 5.6:1 em #F8F6F1 e >= 6.1:1 em #FFFFFF */
+  --alert-ink: #B53D22;  /* >= 5.3:1 em #F8F6F1 e >= 5.7:1 em #FFFFFF */
+  --alert-bg: #FDF2EF;
+}
+
+@media print {
+  :root,
+  [data-theme="paper"] {
+    --bg: #FFFFFF;
+    --bg-2: #F8F6F1;
+    --panel: #F2EFE6;
+    --panel-2: #EAE6DA;
+    --line: rgba(10, 10, 8, 0.12);
+    --line-2: rgba(10, 10, 8, 0.24);
+    --text: #0A0A08;
+    --soft: #2E2C24;
+    --muted: #5E594F;
+    --gold-ink: #7A5E0F;
+    --alert-ink: #B53D22;
+    --alert-bg: #FDF2EF;
+  }
+
+  .grain {
+    display: none !important;
+  }
+
+  /* Preserva fundo escuro intencional em capas, banners de disciplina e cabeçalhos de tabela */
+  .cover-dark-ops,
+  .discipline-banner,
+  .table-header-dark {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
